@@ -8,4 +8,3 @@
 ## ANDROID APP SCHEMA
 ![202310121517111002](https://github.com/q1an-w/390/assets/98671310/fd7b4bfe-87ba-4cbe-8eef-b71e72426462)
 
-## USE CASE 
