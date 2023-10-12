@@ -1,0 +1,11 @@
+## OVERALL SCHEMA
+
+![202310121517111003](https://github.com/q1an-w/390/assets/98671310/6fda9787-4f87-4068-a2bc-36843882f026)
+
+## DATABASE SCHEMA
+![202310121517111001](https://github.com/q1an-w/390/assets/98671310/75231e5c-fff9-48ea-81f3-229525635c1d)
+
+## ANDROID APP SCHEMA
+![202310121517111002](https://github.com/q1an-w/390/assets/98671310/fd7b4bfe-87ba-4cbe-8eef-b71e72426462)
+
+## USE CASE 
