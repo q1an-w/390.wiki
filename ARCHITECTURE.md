@@ -10,5 +10,5 @@
 ![image](https://github.com/q1an-w/390/assets/98671310/3770b9e4-5f6d-4455-b8a4-ce5c8252a09a)
 
 ## SOFTWARE ARCHITECTURE
-![image](https://github.com/q1an-w/390/assets/98671310/51fcb36e-5627-41db-81fb-59536f6e23ba)
+![image](https://github.com/q1an-w/390/assets/98671310/6184e133-091b-4ea3-9a8d-00f75fcbdfed)
 
